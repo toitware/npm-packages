@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.4
+
+- Update the syntax coloring for Toit: statements at the top level, map accesses
+  in strings, and `abstract mixin` aren't shown as errors anymore.
+
 ## 0.4.0
 
 - Switch to @mui v5
